@@ -1,0 +1,19 @@
+h1:hover{
+    color: rgb(252, 252, 252),rgb(235, 224, 227);
+    font-family: monospace;
+    font-size: 65px;
+    background-image: url(./css1.jpeg);
+    text-align: center;
+    cursor: pointer;
+
+}
+body{
+    background-image: url(./tree.jpeg);
+    background-size:  600px; ;
+    background-repeat: no-repeat;
+    background-position:center  bottom;
+    background-attachment: fixed;
+    color: rgb(24, 32, 28);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
